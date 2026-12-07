@@ -15,7 +15,8 @@ Limits: total similarity ≤ 20%, ≤ 5% from any one source, AI Writing Indicat
 - [x] Extract event types (Tables 5 & 6) from the paper
 - [x] Choose 5 event types
 - [x] Part I: 25 incidents (link, date, trigger sentence, notes)
-- [ ] II-1: 5 cases plus at least 5 sources
-- [ ] II-2: 5 cases plus at least 5 sources
+- [x] II-1: 5 cases plus at least 5 sources (11 sources)
+- [x] II-2: 5 cases plus at least 5 sources (10 sources)
+- [x] Report template (`report/report_template.docx`), 47 references, pre-submission check (`tools/check_report.py`)
 - [ ] Write the report (student), then review
 - [ ] Export as `<studentID>.pdf`
