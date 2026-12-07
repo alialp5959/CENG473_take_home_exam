@@ -13,8 +13,8 @@ Limits: total similarity ≤ 20%, ≤ 5% from any one source, AI Writing Indicat
 
 ## Plan
 - [x] Extract event types (Tables 5 & 6) from the paper
-- [ ] Choose 5 event types
-- [ ] Part I: 25 incidents (link, date, trigger sentence, notes)
+- [x] Choose 5 event types
+- [x] Part I: 25 incidents (link, date, trigger sentence, notes)
 - [ ] II-1: 5 cases plus at least 5 sources
 - [ ] II-2: 5 cases plus at least 5 sources
 - [ ] Write the report (student), then review
